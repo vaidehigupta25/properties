@@ -1,0 +1,5 @@
+{
+  "name": "Denver Property Finder",
+  "description": "A static property listing dashboard with interactive hover details, featuring real estate data from Denver.",
+  "requestFramePermissions": []
+}
